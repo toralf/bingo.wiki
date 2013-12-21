@@ -2,7 +2,7 @@ Welcome to the bingo wiki!
 
 At 17th of December 2013 I sent out an email (german language - sry) to few guys, part of this email were the following paragraphs :
 
-> Guten Tag, Herr RA <snip>,
+> Guten Tag, Herr RA [snip],
 
 > Ihr Name ist mir aus der Rubrik des Linux Magazins ein Begriff - vielleicht können Sie mir ja bei folgender Frage unverbindlich weiterhelfen :
 
