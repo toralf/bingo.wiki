@@ -1,6 +1,6 @@
 Welcome to the bingo wiki!
 
-At 17th of December 2013 I sent out an email (german language - sry) to few guys, part of this email were the following paragraphs :
+At 17th of December 2013 I sent out an email (german language - sry) to few guys, part of this email were the following paragraphs (in short: the 2-tier-drawing-process of the lottery is fishy IMO) :
 
 > Guten Tag, Herr RA [snip],
 
