@@ -1,7 +1,8 @@
 In Kürze:
 
 Der Versuch, die Gewinnwahrscheinlichkeiten für "Bingo! Die Umweltlotterie" im Rahmen einer lockeren Programmierübung nachzuvollziehen, ergab völlig andere numerische Ergebnisse als die in [2] publizierten.
-Nach einem Emailverkehr mit Lotto Niedersachsen, einem damals beteiligten Mathematiker und Anderen kann eine Erklärung nicht mehr völlig ausgeschlossen werden: daß nämlich - bildlich gesprochen - vor der Ziehung jeweils einige (wenn auch zufällig ausgewählte) Kugeln aus dem Ziehungsgerät entfernt werden.
+Nach einem Emailverkehr mit Lotto Niedersachsen, einem damals beteiligten Mathematiker und Anderen vermute ich, daß, bildlich gesprochen, vor der Ziehung jeweils einige (wenn auch zufällig ausgewählte) Kugeln aus dem Ziehungsgerät entfernt werden.
+Das ist problematisch, da man der Ziehung live beiwohnen kann und damit der Zuschauer während der Ziehung über seine jeweiligen Gewinnchancen getäuscht wird.
 
 
 Details:
