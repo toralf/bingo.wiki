@@ -7,7 +7,7 @@ Das ist problematisch, da man der Ziehung live beiwohnen kann und damit der Zusc
 
 Details:
 
-Nachdem ich keine grundsätzlichen Programmierfehler im Perl-Skript bingo.pl entdecken konnte und auch Herr Schilli (www.perlmeister.com) nach einem ersten kurzen Blick keine fand, habe ich in einem nächsten Schritt um Dokumente und Details bzgl. des Ziehungsverfahrens bei Lotto nachgefragt -
+Nachdem ich keine grundsätzlichen Programmierfehler im verwendeten Perl-Skript entdecken konnte und auch Herr Schilli (www.perlmeister.com) nach einem ersten kurzen Blick keine fand, habe ich in einem nächsten Schritt um Dokumente und Details bzgl. des Ziehungsverfahrens bei Lotto nachgefragt -
 
 und wurde erst hingehalten und letztendlich abgespeist.
 
