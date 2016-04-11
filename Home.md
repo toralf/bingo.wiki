@@ -1,4 +1,4 @@
-TL;DR
+tl;dr;:
 --------------
 Ein Lotterieteilnehmer erwartet eine "faire" Gewinnwahrscheinlichkeit für alle Lottozahlen. Wer diese "Fairness" aushebelt und den Lotterieteilnehmer darüber nicht informiert, der betrügt.
 
