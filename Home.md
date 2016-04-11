@@ -26,11 +26,10 @@ Man verweist auf verfügbare Literatur und erklärt im gleichen Atemzug, daß ma
 > Niedersachsen veröffentlichten Gewinnwahrscheinlichkeiten
 > übereinstimmen.
 
-So ein 2-stufiges Verfahren jedoch deuted m.E. auf einen sehr bösen Schnitzer im Design hin, da die Ziehung nicht "in einem Rutsch" geschieht, sondern ssich über einen relativ langen Zeitraum (knapp eine Stunde live jeden Sonntag Nachmittag im NDR Fernsehen) hinzieht.
+So ein 2-stufiges Verfahren zeigt in diesem Fall einen sehr bösen Schnitzer im Design auf.
+Nämlich weil die Ziehung nicht "in einem Rutsch" geschieht, sondern sich über einen längeren Zeitraum (knapp eine Stunde live jeden Sonntag Nachmittag im NDR Fernsehen) hinzieht.
 
-So wird u.U. ein Lottospieler z.B. nach vier getroffenen Zahlen vergeblich auf den finalen fünften Treffer zum 1xBingo in der noch leeren ZeileSpalte hoffen. Nämlich deshalb, weil schon *vor* der Ziehung (wahrscheinlich per Zufallsentscheidung durch einen Computer) entschieden wurde, daß aus der betreffenden Zeile/Spalte keine weitere Zahl gezogen wird.
-
-Selbst wenn die Wahrscheinlichkeiten für die "Ziehung einer Zahl in einer gegebenen Zeile/Spalte" deutlich größer 0 ist, ergibt sich kaum ein anderes Bild, sollten diese "Spaltenwahrscheinlichkeiten" schon vor der Ziehung der ersten Zahl für die Dauer der Ziehung feststehen und (deutlich) kleiner 20% sein.
+So wird z.B. ein Lottospieler nach vier getroffenen Zahlen u.U. vergeblich auf den finalen fünften Treffer für das Erreichen der ersten Gewinnstufe, den  "Einfach-Bingo", hoffen. Nämlich dann, wenn schon *vor* der Ziehung (per Zufallsentscheidung) entschieden wurde, daß aus der betreffenden Zeile oder Spalte keine einzige Zahle gezogen werden (Wahrscheinlichkeit = 0). Selbst wenn die Wahrscheinlichkeiten für die "Ziehung einer Zahl in einer gegebenen Zeile oder Spalte" größer 0 ist, ergibt sich prinzipiell kein ein anderes Bild, solange diese Wahrscheinlichkeit nicht bei 20% liegt schon vor der Ziehung der ersten Zahl feststeht.
 
 Meines Erachtens liegt hier ein Beispiel dafür vor, wie eine theoretisch saubere Lösung in der Praxis voll für die Katz' ist, sobald ein einziger und dazu noch für die mathematische Analyse selbst eher nebensächlicher Parameter, nämlich die Ziehungsdauer, "unübliche" Werte annimmt.
 
